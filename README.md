@@ -42,6 +42,22 @@ Once everything was configured, I tested whether it worked as expected.
 | Unauthorized Samba user was denied access | Passed |
 | File sharing still worked after enabling the firewall | Passed |
 
+### Test screenshots
+
+**Authorized access.** I connected from Windows and opened the shared folder containing my test file.
+
+![Windows File Explorer showing the test file on the Ubuntu share](screenshots/windows-smb-share-access.png)
+
+**Unauthorized access.** Windows showed “Access is denied” when I tried to connect with a test account outside the allowed group.
+
+![Windows Command Prompt showing the unauthorized SMB connection was denied](screenshots/smb-unauthorized-access-denied.png)
+
+Additional evidence:
+
+- [Linux file permission test](screenshots/linux-file-permissions-test.png)
+- [Samba listening on port 445](screenshots/samba-port445-listening.png)
+- [Ubuntu firewall rule for SMB](screenshots/ubuntu-ufw-firewall-rules.png)
+
 ## Problems I Ran Into
 
 A few things didn't go smoothly during setup.
